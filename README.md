@@ -14,7 +14,7 @@ Investigar os principais determinantes das matrículas no ensino médio privado,
 
 - Capacidade econômica (PIB per capita)
 - Demografia (população jovem)
-- Estrutura do mercado educacional (participação prévia do ensino privado)
+- Estrutura do mercado educacional (participação prévia do ensino médio privado)
 
 ---
 
